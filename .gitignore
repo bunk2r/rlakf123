@@ -1,0 +1,14 @@
+# Unreal generated folders
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+
+# Large unused asset pack (13GB, not used in Harbor_Main) - excluded to stay within GitHub LFS free quota
+Content/Smugglers_cove/
